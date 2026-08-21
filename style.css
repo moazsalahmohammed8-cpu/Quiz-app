@@ -111,11 +111,6 @@ margin-top: 25px;
 .hide {
     display: none;
 }
-.result-button{
-    display: flex;
-    gap: 22px;
-    margin-top: 20px;
-}
 
 .wrong-question {
     background: white;
