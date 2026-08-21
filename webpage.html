@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Quiz App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="quiz-container">
+      <h1 id="begin">Quiz app</h1>
+      <div id="start-screen">
+        <h1>Programming Basics</h1>
+        <p>test yourself</p>
+        <button id="start-btn">Start Quiz</button>
+      </div>
+
+    
+
+        <div id="quiz" class="hide">
+            <h2 id="question">Question goes here</h2>
+
+            <div id="answers">
+                <button class="answer">Answer 1</button>
+                <button class="answer">Answer 2</button>
+                <button class="answer">Answer 3</button>
+                <button class="answer">Answer 4</button>
+            </div>
+
+          
+      
+            <button id="next-btn">Next</button>
+
+        </div>
+
+        <div id="result" class="hide">
+            <h2>Your Score</h2>
+            <p id="score"></p>
+            <div class="result-buttons">
+            <button id="restart-btn">Try Again</button>
+            <button id="review-btn">Review Wrong Answers</button>
+            </div>
+        </div>
+        <div id="review" class="hide">
+          <h2>Wrong Answers</h2>
+          <div id="wrong-answers"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
